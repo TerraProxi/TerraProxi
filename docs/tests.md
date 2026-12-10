@@ -126,6 +126,9 @@ Commande : `pnpm test:mobile` (aucune base ni serveur nécessaires). Détail : `
 Environnement : `docker compose -f docker-compose.dev.yml up -d`, `pnpm db:seed`, clés Stripe de
 test et `stripe listen`. Comptes de démo : voir `docs/setup.md`.
 
+Onze situations détaillées (mots de passe erronés, remboursement, stock insuffisant, carte refusée,
+session expirée, RGPD…), avec captures, résultats observés et écarts : `docs/scenarios-de-test.md`.
+
 ### Parcours consommateur
 
 - [ ] S'inscrire (case RGPD non cochée → refus, cochée → compte créé)
