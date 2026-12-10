@@ -88,6 +88,7 @@ la base à chaque pull request.
 | [docs/mobile-release.md](docs/mobile-release.md) | Build et publication de l'application mobile |
 | [docs/rgpd.md](docs/rgpd.md) | Conformité RGPD |
 | [docs/tests.md](docs/tests.md) | Plan de tests, résultats et recette |
+| [docs/scenarios-de-test.md](docs/scenarios-de-test.md) | Scénarios de test du point de vue des utilisateurs, résultats observés et écarts |
 | [docs/projet/](docs/projet/) | Backlog produit et tâches de l'équipe |
 
 ## Contribuer
