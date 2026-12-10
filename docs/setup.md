@@ -36,6 +36,9 @@ pnpm db:migrate    # crée / met à jour le schéma (infrastructure/database/mig
 pnpm db:seed       # 21 comptes, 20 producteurs, 31 produits, commandes de démo
 ```
 
+Les photos de démo pointent vers Unsplash, qui retire parfois des images. Avant une démo,
+`pnpm --filter @terraproxi/api db:check-images` liste les URL du seed qui ne répondent plus en 200.
+
 Comptes de démonstration (mot de passe `SEED_PASSWORD`, par défaut `TerraProxi2026!`) :
 
 | Rôle | Email |
